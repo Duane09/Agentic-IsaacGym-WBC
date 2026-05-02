@@ -1,7 +1,7 @@
 # 🤖 Agentic-IsaacGym-WBC
 **An Embodied AI Reinforcement Learning Project Powered by Vibe Coding**
 
-> 🚀 **Author:** Zhipeng Xu (Duane09) | AI Undergraduate
+> 🚀 **Author:** Zhipeng Xu (Duane09) 
 > 💡 **Core Concept:** 本项目展示了如何利用 Claude Code / Copilot 等 Agentic Workflow 极速构建复杂的人形机器人强化学习（RL）控制基线。
 
 ## 📌 项目简介
@@ -17,7 +17,7 @@
 *(请见 `assets/` 文件夹中的训练视频与 TensorBoard 记录)*
 - 📈 TensorBoard 奖励函数收敛曲线
 - 🎥 人形机器人踢正步步态仿真 GIF / MP4
-- 📜 基于此类工作流，本人已产出强化学习顶会一作论文（附在 assets 中）及国家级机器人竞赛三等奖。
+- 📜 基于此类工作流，本人已产出机器人一作论文（附在 assets 中）。
 
-## 🎯 Next Step (Max 计划申请愿景)
-我正在探索从"大模型辅助写代码"向"大模型零样本直接生成机器人 Reward 函数并实时控制"的进阶。亟需小米 Orbit 百万亿 Token 计划支持，打通"LLM 推理 -> 具身智能实体控制"的端到端链路。
+## 🎯 Next Step 
+我正在探索从"大模型辅助写代码"向"大模型零样本直接生成机器人 Reward 函数并实时控制"的进阶。
